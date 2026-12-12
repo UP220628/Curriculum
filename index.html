@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Diego Sebastian Gutierrez Valenciano – Ingeniero en Sistemas Computacionales. Automatización de procesos e IA.">
+<title>Diego Gutierrez | Automatización de Procesos e IA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body>
+
+<header class="nav"><div class="wrap">
+  <b>Diego Gutierrez</b>
+  <nav><ul>
+    <li><a href="#sobre-mi">Sobre mí</a></li>
+    <li><a href="#experiencia">Experiencia</a></li>
+    <li><a href="#muestras">Muestras</a></li>
+    <li><a href="#habilidades">Habilidades</a></li>
+    <li><a href="#certificaciones">Certificaciones</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Diego Sebastian Gutierrez Valenciano</h1>
+    <div class="role">Ingeniero en Sistemas Computacionales · Automatización de Procesos e IA</div>
+    <p>Automatizo reportes, datos y procesos con Python, plataformas low-code e Inteligencia Artificial para eliminar trabajo manual recurrente.</p>
+    <div class="btns">
+      <a class="btn" href="CV_Diego_Gutierrez.pdf" download>Descargar CV (PDF)</a>
+      <a class="btn alt" href="#muestras">Ver muestras</a>
+      <a class="btn alt" href="#contacto">Contactar</a>
+    </div>
+    <div class="meta">
+      <span>📍 Aguascalientes, Ags, México</span>
+      <a href="https://github.com/UP220628" style="color:inherit">GitHub · UP220628</a>
+      <a href="https://www.credly.com/users/diego-sebastian-gutierrez-valenciano" style="color:inherit">Credly</a>
+    </div>
+  </div>
+  <img src="img/perfil.jpeg" alt="Foto de Diego Sebastian Gutierrez Valenciano">
+</div></section>
+
+<section id="sobre-mi"><div class="wrap">
+  <div class="eyebrow">Sobre mí</div>
+  <h2>Resumen profesional</h2>
+  <div class="card">
+    <p style="margin:0">Ingeniero en Sistemas Computacionales con casi 2 años de experiencia en tecnología, enfocado en automatización de procesos, manejo de datos y desarrollo de software. Automaticé procesos de reportes ETL con Python en un entorno de manufactura, reduciendo trabajo manual recurrente. Uso herramientas de IA (ChatGPT, Claude, Copilot) y plataformas de automatización (Power Automate, n8n, Zapier, Make) para identificar oportunidades de mejora y optimizar operaciones. Proactivo para proponer e implementar soluciones, con experiencia en equipos Agile/Scrum.</p>
+  </div>
+  <div class="stats">
+    <div class="card"><b>~2 años</b><span>de experiencia</span></div>
+    <div class="card"><b>ETL</b><span>reportes automatizados</span></div>
+    <div class="card"><b>3</b><span>certificaciones</span></div>
+    <div class="card"><b>ES · EN</b><span>Nativo · Intermedio-Avanzado</span></div>
+  </div>
+</div></section>
+
+<section id="experiencia" style="background:#fff"><div class="wrap">
+  <div class="eyebrow">Trayectoria</div>
+  <h2>Experiencia</h2>
+
+  <div class="job">
+    <h3>Analista Junior de Estrategia y Planeación · Nissan A1</h3>
+    <div class="when">Ago 2025 – Ago 2026</div>
+    <ul>
+      <li>Automaticé la generación y el procesamiento de reportes mensuales con Python y Pandas (ETL: extracción, transformación, validación y entrega), reduciendo trabajo manual recurrente.</li>
+      <li>Diseñé y mantuve una aplicación para el registro y seguimiento de unidades con defectos hasta su reparación y liberación, con base de datos relacional y validación de integridad de datos.</li>
+      <li>Analicé y corregí inconsistencias en los datos reportadas por Operaciones y Aseguramiento de Calidad, dando seguimiento hasta su resolución.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Desarrollador Junior y Soporte de Sitios Web · Universidad Politécnica de Aguascalientes</h3>
+    <div class="when">Ago 2024 – Abr 2025</div>
+    <ul>
+      <li>Brindé soporte, monitoreo y mantenimiento a los sitios web institucionales, atendiendo incidencias de usuarios hasta su resolución.</li>
+      <li>Desarrollé servicios backend y REST APIs para el módulo de gestión institucional, con documentación OpenAPI/Swagger.</li>
+      <li>Optimicé la estructura de datos de la intranet universitaria mediante modelado de datos y optimización de consultas.</li>
+    </ul>
+  </div>
+
+  <div class="eyebrow" style="margin-top:1rem">Educación</div>
+  <div class="grid g2" style="margin-top:.8rem">
+    <div class="card"><b>Ingeniería en Sistemas Computacionales</b><br>Universidad Politécnica de Aguascalientes<br><span style="color:var(--muted)">Ene 2022 – Abr 2026 · Licenciatura</span></div>
+    <div class="card"><b>Técnico en Programación</b><br>CBTIS No. 168<br><span style="color:var(--muted)">Ene 2019 – Ene 2022</span></div>
+  </div>
+</div></section>
+
+<section id="muestras"><div class="wrap">
+  <div class="eyebrow">Portafolio</div>
+  <h2>Muestras de trabajo</h2>
+  <div class="grid g3">
+
+    <article class="card muestra">
+      <div class="demo"><i># etl_reporte_mensual.py</i>
+<em>df</em> = extraer(<u>"fuentes/"</u>)
+<em>df</em> = transformar(df)
+validar(df)   <i># nulos, duplicados, tipos</i>
+entregar(df, <u>"reporte_mensual.xlsx"</u>)
+
+<i>✔ extracción   ✔ validación</i>
+<i>✔ entrega       0 pasos manuales</i></div>
+      <div class="body">
+        <h3>Automatización de reportes ETL</h3>
+        <p>Pipeline que extrae, transforma, valida y entrega los reportes mensuales, sustituyendo el procesamiento manual recurrente.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">ETL</span></div>
+      </div>
+      <a class="link" href="https://github.com/UP220628">Ver en GitHub →</a>
+    </article>
+
+    <article class="card muestra">
+      <div class="demo"><table>
+        <tr><th>Unidad</th><th>Defecto</th><th>Estado</th></tr>
+        <tr><td>U-0141</td><td>Pintura</td><td><span class="pill p1">En reparación</span></td></tr>
+        <tr><td>U-0142</td><td>Ensamble</td><td><span class="pill p2">En revisión</span></td></tr>
+        <tr><td>U-0138</td><td>Eléctrico</td><td><span class="pill p3">Liberada</span></td></tr>
+      </table></div>
+      <div class="body">
+        <h3>Seguimiento de unidades con defectos</h3>
+        <p>Aplicación para registrar unidades con defecto y darles seguimiento hasta su reparación y liberación, con base de datos relacional y validación de integridad.</p>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">Modelado de datos</span><span class="tag">Validación</span></div>
+      </div>
+      <a class="link" href="https://github.com/UP220628">Ver en GitHub →</a>
+    </article>
+
+    <article class="card muestra">
+      <div class="demo"><em>GET </em>  /api/usuarios       <i>200</i>
+<em>POST</em>  /api/usuarios       <i>201</i>
+<em>GET </em>  /api/usuarios/{id}  <i>200</i>
+<em>PUT </em>  /api/usuarios/{id}  <i>200</i>
+<em>DEL </em>  /api/usuarios/{id}  <i>204</i>
+
+<i>OpenAPI / Swagger</i></div>
+      <div class="body">
+        <h3>REST APIs de gestión institucional</h3>
+        <p>Servicios backend para el módulo de gestión institucional de la universidad, documentados con OpenAPI/Swagger.</p>
+        <div class="tags"><span class="tag">Node.js</span><span class="tag">REST</span><span class="tag">Swagger</span></div>
+      </div>
+      <a class="link" href="https://github.com/UP220628">Ver en GitHub →</a>
+    </article>
+
+  </div>
+  <p class="note">Las vistas son ilustrativas (los proyectos reales son de uso interno y no incluyen datos confidenciales). Se pueden reemplazar por capturas o demos.</p>
+</div></section>
+
+<section id="habilidades" style="background:#fff"><div class="wrap">
+  <div class="eyebrow">Stack</div>
+  <h2>Habilidades</h2>
+  <div class="grid g3">
+    <div class="card skill"><h3>Automatización de procesos</h3><div class="tags"><span class="tag">Power Automate</span><span class="tag">n8n</span><span class="tag">Zapier</span><span class="tag">Make</span><span class="tag">Python</span><span class="tag">Reportes</span><span class="tag">ETL</span><span class="tag">Scripting</span></div></div>
+    <div class="card skill"><h3>Inteligencia Artificial</h3><div class="tags"><span class="tag">ChatGPT</span><span class="tag">Claude</span><span class="tag">GitHub Copilot</span><span class="tag">Prompt Engineering</span><span class="tag">scikit-learn</span><span class="tag">Fundamentos de ML</span></div></div>
+    <div class="card skill"><h3>Datos y BI</h3><div class="tags"><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Pandas</span><span class="tag">Modelado de datos</span><span class="tag">Validación de datos</span></div></div>
+    <div class="card skill"><h3>Desarrollo e integraciones</h3><div class="tags"><span class="tag">APIs RESTful</span><span class="tag">Node.js</span><span class="tag">React.js</span><span class="tag">JavaScript</span><span class="tag">Azure</span><span class="tag">Git</span><span class="tag">GitHub Actions</span><span class="tag">CI/CD</span><span class="tag">Docker</span></div></div>
+    <div class="card skill"><h3>Metodologías y blandas</h3><div class="tags"><span class="tag">Agile / Scrum</span><span class="tag">Documentación técnica</span><span class="tag">Pensamiento analítico</span><span class="tag">Iniciativa</span><span class="tag">Adaptabilidad</span><span class="tag">Trabajo en equipo</span></div></div>
+    <div class="card skill"><h3>Idiomas</h3><div class="tags"><span class="tag">Español · Nativo</span><span class="tag">Inglés · Intermedio-Avanzado</span></div></div>
+  </div>
+</div></section>
+
+<section id="certificaciones"><div class="wrap">
+  <div class="eyebrow">Formación continua</div>
+  <h2>Certificaciones</h2>
+  <div class="grid">
+    <div class="card cert"><div><b>Ruta en Analítica de Datos</b>IBM SkillsBuild</div><span>Sep 2026</span></div>
+    <div class="card cert"><div><b>Scrum Fundamentals Certified (SFC)</b>Scrum</div><span>Ene 2025</span></div>
+    <div class="card cert"><div><b>Microsoft Azure Fundamentals</b>Microsoft</div><span>Ene 2025</span></div>
+  </div>
+  <p class="note"><a href="https://www.credly.com/users/diego-sebastian-gutierrez-valenciano">Ver insignias en Credly →</a></p>
+</div></section>
+
+<section id="contacto" class="contact"><div class="wrap">
+  <div class="eyebrow">Contacto</div>
+  <h2>Hablemos</h2>
+  <p>¿Tienes un proceso manual que se pueda automatizar? Escríbeme.</p>
+  <div class="btns">
+    <a class="btn" href="mailto:dgutierrezvalenciano@gmail.com">dgutierrezvalenciano@gmail.com</a>
+    <a class="btn alt" href="https://wa.me/524493630756" target="_blank" rel="noopener">WhatsApp · 449 363 0756</a>
+    <a class="btn alt" href="https://github.com/UP220628" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></section>
+
+<footer>© 2026 Diego Sebastian Gutierrez Valenciano</footer>
+</body>
+</html>
