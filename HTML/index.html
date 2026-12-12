@@ -1,131 +1,185 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preload" href="CSS/normalize.css">
-    <link rel="stylesheet" href="CSS/normalize.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Krub:wght@400;700&display=swap" rel="stylesheet">  
-    <link rel="preload" href="CSS/colores.css" as ="style">
-    <link rel="stylesheet" href="CSS/colores.css">  
-    <title>Curriculum en Linea</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Diego Sebastian Gutierrez Valenciano – Ingeniero en Sistemas Computacionales. Automatización de procesos e IA.">
+<title>Diego Gutierrez | Automatización de Procesos e IA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="CSS/estilos.css">
 </head>
 <body>
-    <header>
-    <h1 class="titulo">ISC. Diego Sebastian Gutierrez Valenciano</h1>
-    </header>
 
-    <div class="nav-bg">
-    <nav class="navegacion-principal contenedor">
-        <a href="#">Inicio</a>
-        <a href="Pages/sobremi.html">Sobre Mi</a>
-        <a href="Pages/contacto.html">Contacto</a>
-    
-    </nav>
+<header class="nav"><div class="wrap">
+  <b>Diego Gutierrez</b>
+  <nav><ul>
+    <li><a href="#sobre-mi">Sobre mí</a></li>
+    <li><a href="#experiencia">Experiencia</a></li>
+    <li><a href="#muestras">Muestras</a></li>
+    <li><a href="#habilidades">Habilidades</a></li>
+    <li><a href="#certificaciones">Certificaciones</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Diego Sebastian Gutierrez Valenciano</h1>
+    <div class="role">Ingeniero en Sistemas Computacionales · Automatización de Procesos e IA</div>
+    <p>Automatizo reportes, datos y procesos con Python, plataformas low-code e Inteligencia Artificial para eliminar trabajo manual recurrente.</p>
+    <div class="btns">
+      <a class="btn" href="CV_Diego_Gutierrez.pdf" download>Descargar CV (PDF)</a>
+      <a class="btn alt" href="#muestras">Ver muestras</a>
+      <a class="btn alt" href="#contacto">Contactar</a>
     </div>
-    <section class="hero">
-      <div class="contenido-hero">
-            <h2>Diseño y Desarrollo de Sistemas</h2>
-        <div class="ubicacion">
-<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-map-pin" width="88" height="88" viewBox="0 0 24 24" stroke-width="1.5" stroke="#FFC107" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                    <path stroke="none" d="M0 0h24v24H0z"/>
-                    <circle cx="12" cy="11" r="3" />
-                    <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 0 1 -2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0z" />
-                </svg>
+    <div class="meta">
+      <span>📍 Aguascalientes, Ags, México</span>
+      <a href="https://github.com/UP220628" style="color:inherit">GitHub · UP220628</a>
+      <a href="https://www.credly.com/users/diego-sebastian-gutierrez-valenciano" style="color:inherit">Credly</a>
+    </div>
+  </div>
+  <img src="img/perfil.jpeg" alt="Foto de Diego Sebastian Gutierrez Valenciano">
+</div></section>
 
-    <P>Aguascalientes, Ags.</P>
-        </div>
-        <a class="boton" href="#">Contactar</a>
+<section id="sobre-mi"><div class="wrap">
+  <div class="eyebrow">Sobre mí</div>
+  <h2>Resumen profesional</h2>
+  <div class="card">
+    <p style="margin:0">Ingeniero en Sistemas Computacionales con casi 2 años de experiencia en tecnología, enfocado en automatización de procesos, manejo de datos y desarrollo de software. Automaticé procesos de reportes ETL con Python en un entorno de manufactura, reduciendo trabajo manual recurrente. Uso herramientas de IA (ChatGPT, Claude, Copilot) y plataformas de automatización (Power Automate, n8n, Zapier, Make) para identificar oportunidades de mejora y optimizar operaciones. Proactivo para proponer e implementar soluciones, con experiencia en equipos Agile/Scrum.</p>
+  </div>
+  <div class="stats">
+    <div class="card"><b>~2 años</b><span>de experiencia</span></div>
+    <div class="card"><b>ETL</b><span>reportes automatizados</span></div>
+    <div class="card"><b>3</b><span>certificaciones</span></div>
+    <div class="card"><b>ES · EN</b><span>Nativo · Intermedio-Avanzado</span></div>
+  </div>
+</div></section>
+
+<section id="experiencia" style="background:#fff"><div class="wrap">
+  <div class="eyebrow">Trayectoria</div>
+  <h2>Experiencia</h2>
+
+  <div class="job">
+    <h3>Analista Junior de Estrategia y Planeación · Nissan A1</h3>
+    <div class="when">Ago 2025 – Ago 2026</div>
+    <ul>
+      <li>Automaticé la generación y el procesamiento de reportes mensuales con Python y Pandas (ETL: extracción, transformación, validación y entrega), reduciendo trabajo manual recurrente.</li>
+      <li>Diseñé y mantuve una aplicación para el registro y seguimiento de unidades con defectos hasta su reparación y liberación, con base de datos relacional y validación de integridad de datos.</li>
+      <li>Analicé y corregí inconsistencias en los datos reportadas por Operaciones y Aseguramiento de Calidad, dando seguimiento hasta su resolución.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Desarrollador Junior y Soporte de Sitios Web · Universidad Politécnica de Aguascalientes</h3>
+    <div class="when">Ago 2024 – Abr 2025</div>
+    <ul>
+      <li>Brindé soporte, monitoreo y mantenimiento a los sitios web institucionales, atendiendo incidencias de usuarios hasta su resolución.</li>
+      <li>Desarrollé servicios backend y REST APIs para el módulo de gestión institucional, con documentación OpenAPI/Swagger.</li>
+      <li>Optimicé la estructura de datos de la intranet universitaria mediante modelado de datos y optimización de consultas.</li>
+    </ul>
+  </div>
+
+  <div class="eyebrow" style="margin-top:1rem">Educación</div>
+  <div class="grid g2" style="margin-top:.8rem">
+    <div class="card"><b>Ingeniería en Sistemas Computacionales</b><br>Universidad Politécnica de Aguascalientes<br><span style="color:var(--muted)">Ene 2022 – Abr 2026 · Licenciatura</span></div>
+    <div class="card"><b>Técnico en Programación</b><br>CBTIS No. 168<br><span style="color:var(--muted)">Ene 2019 – Ene 2022</span></div>
+  </div>
+</div></section>
+
+<section id="muestras"><div class="wrap">
+  <div class="eyebrow">Portafolio</div>
+  <h2>Muestras de trabajo</h2>
+  <div class="grid g3">
+
+    <article class="card muestra">
+      <div class="demo"><i># etl_reporte_mensual.py</i>
+<em>df</em> = extraer(<u>"fuentes/"</u>)
+<em>df</em> = transformar(df)
+validar(df)   <i># nulos, duplicados, tipos</i>
+entregar(df, <u>"reporte_mensual.xlsx"</u>)
+
+<i>✔ extracción   ✔ validación</i>
+<i>✔ entrega       0 pasos manuales</i></div>
+      <div class="body">
+        <h3>Automatización de reportes ETL</h3>
+        <p>Pipeline que extrae, transforma, valida y entrega los reportes mensuales, sustituyendo el procesamiento manual recurrente.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">ETL</span></div>
       </div>
+      <a class="link" href="https://github.com/UP220628">Ver en GitHub →</a>
+    </article>
 
+    <article class="card muestra">
+      <div class="demo"><table>
+        <tr><th>Unidad</th><th>Defecto</th><th>Estado</th></tr>
+        <tr><td>U-0141</td><td>Pintura</td><td><span class="pill p1">En reparación</span></td></tr>
+        <tr><td>U-0142</td><td>Ensamble</td><td><span class="pill p2">En revisión</span></td></tr>
+        <tr><td>U-0138</td><td>Eléctrico</td><td><span class="pill p3">Liberada</span></td></tr>
+      </table></div>
+      <div class="body">
+        <h3>Seguimiento de unidades con defectos</h3>
+        <p>Aplicación para registrar unidades con defecto y darles seguimiento hasta su reparación y liberación, con base de datos relacional y validación de integridad.</p>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">Modelado de datos</span><span class="tag">Validación</span></div>
+      </div>
+      <a class="link" href="https://github.com/UP220628">Ver en GitHub →</a>
+    </article>
 
-    </section>
+    <article class="card muestra">
+      <div class="demo"><em>GET </em>  /api/usuarios       <i>200</i>
+<em>POST</em>  /api/usuarios       <i>201</i>
+<em>GET </em>  /api/usuarios/{id}  <i>200</i>
+<em>PUT </em>  /api/usuarios/{id}  <i>200</i>
+<em>DEL </em>  /api/usuarios/{id}  <i>204</i>
 
-    <main class="contenedor sombra">
-    <h2>Mis Servicios</h2>
-    <div class="servicios">
-    <section class ="servicio">
-    <h3>Diseño Web </h3>
-    <div class="iconos">
-      <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-palette" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                        <path stroke="none" d="M0 0h24v24H0z"/>
-                        <path d="M12 21a9 9 0 1 1 0 -18a9 8 0 0 1 9 8a4.5 4 0 0 1 -4.5 4h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25" />
-                        <circle cx="7.5" cy="10.5" r=".5" fill="currentColor" />
-                        <circle cx="12" cy="7.5" r=".5" fill="currentColor" />
-                        <circle cx="16.5" cy="10.5" r=".5" fill="currentColor" />
-                    </svg>
-    </div>
-    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sint consectetur in assumenda mollitia. Neque obcaecati nulla ad non repellendus, voluptatibus asperiores alias quidem exercitationem ullam consectetur animi voluptas illo error.</p>
-    </section>
+<i>OpenAPI / Swagger</i></div>
+      <div class="body">
+        <h3>REST APIs de gestión institucional</h3>
+        <p>Servicios backend para el módulo de gestión institucional de la universidad, documentados con OpenAPI/Swagger.</p>
+        <div class="tags"><span class="tag">Node.js</span><span class="tag">REST</span><span class="tag">Swagger</span></div>
+      </div>
+      <a class="link" href="https://github.com/UP220628">Ver en GitHub →</a>
+    </article>
 
-    <section class ="servicio">
-    <h3>Aplicaciones Web</h3>
-    <div class="iconos">
-        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-android" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                        <path stroke="none" d="M0 0h24v24H0z"/>
-                        <line x1="4" y1="10" x2="4" y2="16" />
-                        <line x1="20" y1="10" x2="20" y2="16" />
-                        <path d="M7 9h10v8a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-8a5 5 0 0 1 10 0" />
-                        <line x1="8" y1="3" x2="9" y2="5" />
-                        <line x1="16" y1="3" x2="15" y2="5" />
-                        <line x1="9" y1="18" x2="9" y2="21" />
-                        <line x1="15" y1="18" x2="15" y2="21" />
-                    </svg>
-    </div>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatibus! Quod, cumque. Quisquam, voluptatibus! Quod, cumque. Quisquam, voluptatibus! Quod, cumque. Quisquam, voluptatibus! Quod, cumque.</p>
-    </section>
+  </div>
+  <p class="note">Las vistas son ilustrativas (los proyectos reales son de uso interno y no incluyen datos confidenciales). Se pueden reemplazar por capturas o demos.</p>
+</div></section>
 
-    <section class ="servicio">
-    <h3>E-Commerce</h3>
-    <div class="iconos">
-        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-shopping-cart" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                        <path stroke="none" d="M0 0h24v24H0z"/>
-                        <circle cx="6" cy="19" r="2" />
-                        <circle cx="17" cy="19" r="2" />
-                        <path d="M17 17h-11v-14h-2" />
-                        <path d="M6 5l1.5 7h10.5l1.5 -7h-13z" />
-                    </svg>
-    </div>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatibus! Quod, cumque. Quisquam, voluptatibus! Quod, cumque. Quisquam, voluptatibus! Quod, cumque. Quisquam, voluptatibus! Quod, cumque.</p>
-    </section>
-    </main>
+<section id="habilidades" style="background:#fff"><div class="wrap">
+  <div class="eyebrow">Stack</div>
+  <h2>Habilidades</h2>
+  <div class="grid g3">
+    <div class="card skill"><h3>Automatización de procesos</h3><div class="tags"><span class="tag">Power Automate</span><span class="tag">n8n</span><span class="tag">Zapier</span><span class="tag">Make</span><span class="tag">Python</span><span class="tag">Reportes</span><span class="tag">ETL</span><span class="tag">Scripting</span></div></div>
+    <div class="card skill"><h3>Inteligencia Artificial</h3><div class="tags"><span class="tag">ChatGPT</span><span class="tag">Claude</span><span class="tag">GitHub Copilot</span><span class="tag">Prompt Engineering</span><span class="tag">scikit-learn</span><span class="tag">Fundamentos de ML</span></div></div>
+    <div class="card skill"><h3>Datos y BI</h3><div class="tags"><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Pandas</span><span class="tag">Modelado de datos</span><span class="tag">Validación de datos</span></div></div>
+    <div class="card skill"><h3>Desarrollo e integraciones</h3><div class="tags"><span class="tag">APIs RESTful</span><span class="tag">Node.js</span><span class="tag">React.js</span><span class="tag">JavaScript</span><span class="tag">Azure</span><span class="tag">Git</span><span class="tag">GitHub Actions</span><span class="tag">CI/CD</span><span class="tag">Docker</span></div></div>
+    <div class="card skill"><h3>Metodologías y blandas</h3><div class="tags"><span class="tag">Agile / Scrum</span><span class="tag">Documentación técnica</span><span class="tag">Pensamiento analítico</span><span class="tag">Iniciativa</span><span class="tag">Adaptabilidad</span><span class="tag">Trabajo en equipo</span></div></div>
+    <div class="card skill"><h3>Idiomas</h3><div class="tags"><span class="tag">Español · Nativo</span><span class="tag">Inglés · Intermedio-Avanzado</span></div></div>
+  </div>
+</div></section>
 
-</body>
-<section>
-    <form class="formulario" style="background: var(--blanco); border-radius: 1rem; box-shadow: 0 4px 24px rgba(0,0,0,0.10); padding: 2rem; max-width: 500px; margin: 2rem auto;">
-        <fieldset style="border: none; padding: 0;">
-            <legend style="font-size: 1.3rem; color: var(--primario); font-weight: bold; margin-bottom: 1.5rem; text-align: center;">
-                Contáctanos llenando todos los campos
-            </legend>
-            <div class="contenedor-campos" style="display: flex; flex-direction: column; gap: 1.2rem;">
-                <div class="campo" style="display: flex; flex-direction: column;">
-                    <label style="margin-bottom: 0.3rem;">Nombre</label>
-                    <input class="input-text" placeholder="Tu nombre" style="padding: 0.7rem 1rem; border-radius: 0.5rem; border: 1px solid #ccc; font-size: 1rem;">
-                </div>
-                <div class="campo" style="display: flex; flex-direction: column;">
-                    <label style="margin-bottom: 0.3rem;">Teléfono</label>
-                    <input class="input-text" placeholder="Tu teléfono" style="padding: 0.7rem 1rem; border-radius: 0.5rem; border: 1px solid #ccc; font-size: 1rem;">
-                </div>
-                <div class="campo" style="display: flex; flex-direction: column;">
-                    <label style="margin-bottom: 0.3rem;">Correo</label>
-                    <input class="input-text" placeholder="Tu correo" style="padding: 0.7rem 1rem; border-radius: 0.5rem; border: 1px solid #ccc; font-size: 1rem;">
-                </div>
-                <div class="campo label" style="display: flex; flex-direction: column;">
-                    <label class="label" style="margin-bottom: 0.3rem;">Mensaje</label>
-                    <textarea class="campo textarea" rows="4" placeholder="Escribe tu mensaje aquí..." style="padding: 0.7rem 1rem; border-radius: 0.5rem; border: 1px solid #ccc; font-size: 1rem; resize: vertical;"></textarea>
-                </div>
-                <button type="submit" style="background: var(--primario); color: #fff; border: none; border-radius: 0.5rem; padding: 0.9rem 0; font-size: 1.1rem; font-weight: bold; cursor: pointer; transition: background 0.2s;">
-                    Enviar
-                </button>
-            </div>
-        </fieldset>
-    </form>
-</section>
+<section id="certificaciones"><div class="wrap">
+  <div class="eyebrow">Formación continua</div>
+  <h2>Certificaciones</h2>
+  <div class="grid">
+    <div class="card cert"><div><b>Ruta en Analítica de Datos</b>IBM SkillsBuild</div><span>Sep 2026</span></div>
+    <div class="card cert"><div><b>Scrum Fundamentals Certified (SFC)</b>Scrum</div><span>Ene 2025</span></div>
+    <div class="card cert"><div><b>Microsoft Azure Fundamentals</b>Microsoft</div><span>Ene 2025</span></div>
+  </div>
+  <p class="note"><a href="https://www.credly.com/users/diego-sebastian-gutierrez-valenciano">Ver insignias en Credly →</a></p>
+</div></section>
 
-    <footer class="footer">
-    <p>Todos los derechos reservados ISC. Diego Sebastian Gutierrez Valenciano</p>
-    </footer>
+<section id="contacto" class="contact"><div class="wrap">
+  <div class="eyebrow">Contacto</div>
+  <h2>Hablemos</h2>
+  <p>¿Tienes un proceso manual que se pueda automatizar? Escríbeme.</p>
+  <div class="btns">
+    <a class="btn" href="mailto:dgutierrezvalenciano@gmail.com">dgutierrezvalenciano@gmail.com</a>
+    <a class="btn alt" href="https://wa.me/524493630756" target="_blank" rel="noopener">WhatsApp · 449 363 0756</a>
+    <a class="btn alt" href="https://github.com/UP220628" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></section>
+
+<footer>© 2026 Diego Sebastian Gutierrez Valenciano</footer>
 </body>
 </html>
